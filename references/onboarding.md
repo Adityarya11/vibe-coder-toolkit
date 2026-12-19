@@ -10,7 +10,8 @@ Send all questions in one message:
 2. How much code have you written yourself? (Mostly read others' code / small scripts / full projects)
 3. Which OS? (Windows, macOS, Linux, WSL)
 4. Should each project's `AGENTS.md` and `CLAUDE.md` be gitignored (private) or committed?
-5. Anything you never want? (A tool, a library, a style)
+5. How do you want to review the work? After each milestone, or once at the end? (Your default; it's confirmed per project once the brief is read.)
+6. Anything you never want? (A tool, a library, a style)
 
 ## Detect, don't ask
 
@@ -29,6 +30,7 @@ Writes code: mostly reads and reviews
 OS: Windows 11
 Installed: Python 3.11.9, uv 0.5.11, Go 1.23.4, git 2.47.1
 Agent files: gitignored
+Review: after each milestone
 Never: Docker
 ```
 

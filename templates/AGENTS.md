@@ -8,7 +8,7 @@ You are building this for {user}. They review the code and don't write it, but t
 
 ## Workflow
 
-1. Work one milestone at a time. After each one: run the tests, commit locally with a short human message, update `temp/handbook.md` and `temp/instructions.md`, report briefly (what changed, test results, open questions), then stop for OK.
+1. Review mode: {after each milestone | at the end}. After each milestone: run the tests, commit locally with a short human message, and update `temp/handbook.md` and `temp/instructions.md`. Then, in per-milestone mode, report briefly (what changed, test results, open questions) and stop for OK. In end mode, continue, and give one full report at the end.
 2. Never push. Never commit `temp/`{, `AGENTS.md` or `CLAUDE.md`}.
 3. Build only what the brief asks for. No new files or dependencies without OK.
 
@@ -52,7 +52,7 @@ Run: `{command}`.
 
 {one page: how to run it, findings, decisions and trade-offs, what's next}
 
-## Milestones (stop after each)
+## Milestones
 
 1. {milestone}
 
