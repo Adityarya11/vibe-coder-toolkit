@@ -22,7 +22,7 @@ If a needed tool is missing: explain in one or two plain sentences what it is an
 
 Create `~/.vibe-coder/profile.md`:
 
-```
+```markdown
 # vibe-coder profile
 Languages: Python (intermediate), Go (beginner)
 Writes code: mostly reads and reviews

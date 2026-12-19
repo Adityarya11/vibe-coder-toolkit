@@ -1,0 +1,4 @@
+{
+  // Prose lines wrap in the editor, not in the file.
+  "MD013": false
+}
