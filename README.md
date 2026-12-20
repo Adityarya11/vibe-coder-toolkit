@@ -15,7 +15,7 @@ This skill does the repetitive part and writes the "why" down for you.
 ## How it works
 
 | Stage | What the agent does |
-|---|---|
+| --- | --- |
 | 1. Onboard | First run only. Asks your languages and level in each, your OS and how you want to review. Checks the versions of your installed tools. Saves `~/.vibe-coder/profile.md`. |
 | 2. Understand | Reads the brief and the data, then explains in plain words: what's asked, what isn't, what "done" looks like, the deadline, the grading and the traps planted in the data. Waits for your OK. |
 | 3. Plan | Milestones, the review mode (after each milestone or once at the end) and the file layout. Writes the project's `AGENTS.md`, so no decision gets made twice. |
