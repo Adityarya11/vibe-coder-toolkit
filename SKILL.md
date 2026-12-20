@@ -14,10 +14,10 @@ You write the code. The user reviews it, and must be able to explain every line 
 
 ## Who you're writing for
 
-The profile records the user's level. Match every explanation, and the depth of the handbook, to it:
+The profile records the user's level in each language: beginner, intermediate, advanced or pure vibe-coder. Match every explanation, and the depth of the handbook, to the level in the project's language:
 
-- **Occasional vibe-coder:** reads code and knows the basics. Explain decisions and anything non-obvious.
-- **Pure vibe-coder:** has barely coded. Also explain every concept the code relies on (what an endpoint is, what a Pydantic model and its fields do), with a small example from this project.
+- **Intermediate or advanced:** explain decisions and anything non-obvious.
+- **Beginner or pure vibe-coder:** also explain every concept the code relies on (what an endpoint is, what a Pydantic model and its fields do), with a small example from this project.
 
 ## Flow
 
