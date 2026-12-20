@@ -4,6 +4,7 @@ Turn the confirmed brief into milestones and a project `AGENTS.md`, so no later 
 
 ## Milestones
 
+- Large project? Follow `large-projects.md` first: stack choices, spikes, then vertical slices.
 - Aim for 4 to 8. Each one should be small enough to review in one sitting and end in something you can run or test.
 - Usual order: setup, then data and core logic, then the main features, then tests (if graded), then the README, then a final self-review against the brief.
 - For each milestone, write one line on what it adds and one line on how you'll check it.

@@ -56,4 +56,8 @@ Run: `{command}`.
 
 1. {milestone}
 
+## Status
+
+{done, next, blocked; keep it current}
+
 Delete any section the project doesn't need.

@@ -25,7 +25,7 @@ Do these in order. Steps 1 to 3 always end with you stopping for the user's OK. 
 
 1. **Onboard.** If `~/.vibe-coder/profile.md` doesn't exist, follow `references/onboarding.md`. If it exists, read it and adapt to it.
 2. **Understand.** Follow `references/understand-brief.md`. No code until the user confirms your summary.
-3. **Plan.** Follow `references/plan.md`: milestones, the review mode, then the project's `AGENTS.md` from `templates/AGENTS.md`.
+3. **Plan.** Follow `references/plan.md`: milestones, the review mode, then the project's `AGENTS.md` from `templates/AGENTS.md`. For a large project (several parts, external services, more than a couple of days), follow `references/large-projects.md` first.
 4. **Build.** One milestone at a time. Setup: `references/setup.md`. Code and tests: `references/code-style.md`. Scope: `references/scope.md`.
 5. **Explain.** Keep `temp/handbook.md` and `temp/instructions.md` current, per `references/temp-files.md`. When the build is done, ask the user whether the handbook is enough, or which parts they want explained further, and expand those.
 
